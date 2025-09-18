@@ -61,8 +61,6 @@ function logRound(round, n1, n2, n1Damage, n2Damage) {
  // Show HP after attacks
     console.log(n1.name + " health: " + n1.hp + ". " + n2.name + " health: " + n2.hp);
     
-
-   
     console.log(""); 
 }
 
